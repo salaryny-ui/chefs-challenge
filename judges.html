@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الحكام والأسئلة - Chef's Challenge</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #e04350;">
+<div class="container">
+<a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-fire"></i> Chef's Challenge</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav me-auto">
+<li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+<li class="nav-item"><a class="nav-link" href="challenges.html">التحديات</a></li>
+<li class="nav-item"><a class="nav-link" href="registration.html">التسجيل</a></li>
+<li class="nav-item"><a class="nav-link active" href="judges.html">الحكام</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">تواصل معنا</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<div class="container my-5">
+<h2 class="text-center fw-bold mb-4">فريق الحكام</h2>
+<div class="row g-4 mb-5">
+  
+<div class="col-md-3 text-center">
+<div class="card shadow-sm"><div class="card-body"><i class="bi bi-person-circle fs-1 text-danger"></i><h5 class="mt-2">الشيف أحمد العتيبي</h5><span class="badge bg-warning text-dark">خبير الإفطار</span><p class="mt-2 small text-muted">خبرة 20 سنة في الطبخ العربي والعالمي</p><button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#judgeModal1">عرض الملف الشخصي</button></div></div>
+</div>
+
+<div class="col-md-3 text-center">
+<div class="card shadow-sm"><div class="card-body"><i class="bi bi-person-circle fs-1 text-danger"></i><h5 class="mt-2">الشيفة سارة القحطاني</h5><span class="badge bg-danger">خبيرة الحلويات</span><p class="mt-2 small text-muted">متخصصة في الحلويات الشرقية والغربية</p><button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#judgeModal2">عرض الملف الشخصي</button></div></div>
+</div>
+
+<div class="col-md-3 text-center">
+<div class="card shadow-sm"><div class="card-body"><i class="bi bi-person-circle fs-1 text-danger"></i><h5 class="mt-2">الشيف محمد الشريف</h5><span class="badge bg-dark">خبير الشواء</span><p class="mt-2 small text-muted">حائز على جوائز دولية في فن الشواء</p><button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#judgeModal3">عرض الملف الشخصي</button></div></div>
+</div>
+
+<div class="col-md-3 text-center">
+<div class="card shadow-sm"><div class="card-body"><i class="bi bi-person-circle fs-1 text-danger"></i><h5 class="mt-2">الشيفة نورة الدوسري</h5><span class="badge bg-success">خبيرة المطبخ العالمي</span><p class="mt-2 small text-muted">درست الطبخ في فرنسا وإيطاليا واليابان</p><button class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#judgeModal4">عرض الملف الشخصي</button></div></div>
+</div>
+
+</div>
+
+<h2 class="text-center fw-bold mb-4">الأسئلة الشائعة</h2>
+<div class="accordion" id="faqAccordion">
+<div class="accordion-item">
+<h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">كيف يمكنني التسجيل في المسابقة؟</button></h2>
+<div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">يمكنك التسجيل من خلال صفحة التسجيل على الموقع وإدخال بيانات فريقك، وسنتواصل معك عبر البريد الإلكتروني لتأكيد طلبك.</div></div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">ما هو عدد أعضاء الفريق؟</button></h2>
+<div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">يتراوح عدد أعضاء الفريق من 2 إلى 5 أعضاء حسب نوع التحدي الذي تختاره.</div></div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">هل المشاركة مجانية؟</button></h2>
+<div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">نعم المشاركة مجانية تماماً لجميع الفرق المسجلة، وسيتم توفير جميع المكونات والأدوات اللازمة.</div></div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">ما هي معايير التقييم؟</button></h2>
+<div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">يتم التقييم بناءً على الطعم والمظهر والإبداع والوقت المستغرق في التحضير.</div></div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">متى سيتم إعلان النتائج؟</button></h2>
+<div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">سيتم إعلان النتائج في نهاية كل يوم من أيام المسابقة، والنتائج النهائية في حفل الختام.</div></div>
+</div>
+</div>
+</div>
+
+<div class="modal fade" id="judgeModal1" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+<div class="modal-header" style="background-color: #c0392b; color:white;"><h5 class="modal-title">الشيف أحمد العتيبي</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+<div class="modal-body"><div class="text-center mb-3"><i class="bi bi-person-circle fs-1 text-danger"></i></div><p>أستاذ جامعي وباحث في مجال الذكاء الاصطناعي، لديه خبرة أكثر من 20 عاماً في مجال الطبخ العربي الأصيل، شارك في تحكيم العديد من المسابقات الدولية.</p><p><i class="bi bi-linkedin text-primary"></i> <i class="bi bi-twitter text-info ms-2"></i> <i class="bi bi-envelope text-danger ms-2"></i></p></div>
+<div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button></div>
+</div></div></div>
+
+<div class="modal fade" id="judgeModal2" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+<div class="modal-header" style="background-color: #c0392b; color:white;"><h5 class="modal-title">الشيفة سارة القحطاني</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+<div class="modal-body"><div class="text-center mb-3"><i class="bi bi-person-circle fs-1 text-danger"></i></div><p>متخصصة في الحلويات الشرقية والغربية، درست في أفضل مدارس الطبخ في أوروبا، وصاحبة أشهر سلسلة حلويات في المنطقة.</p></div>
+<div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button></div>
+</div></div></div>
+
+<div class="modal fade" id="judgeModal3" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+<div class="modal-header" style="background-color: #c0392b; color:white;"><h5 class="modal-title">الشيف محمد الشريف</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+<div class="modal-body"><div class="text-center mb-3"><i class="bi bi-person-circle fs-1 text-danger"></i></div><p>حائز على جوائز دولية في فن الشواء، خبرة 15 سنة في تنظيم وتحكيم مسابقات الشواء على مستوى العالم العربي.</p></div>
+<div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button></div>
+</div></div></div>
+
+<div class="modal fade" id="judgeModal4" tabindex="-1"><div class="modal-dialog"><div class="modal-content">
+<div class="modal-header" style="background-color: #c0392b; color:white;"><h5 class="modal-title">الشيفة نورة الدوسري</h5><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button></div>
+<div class="modal-body"><div class="text-center mb-3"><i class="bi bi-person-circle fs-1 text-danger"></i></div><p>درست الطبخ في فرنسا وإيطاليا واليابان، متخصصة في دمج المطابخ العالمية مع الطابع العربي الأصيل.</p></div>
+<div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">إغلاق</button></div>
+</div></div></div>
+
+<footer class="text-white text-center py-3" style="background-color: #c0392b;">
+<p class="mb-0"><i class="bi bi-twitter"></i> <i class="bi bi-instagram ms-2"></i> <i class="bi bi-youtube ms-2"></i> جميع الحقوق محفوظة &copy; 2026 Chef's Challenge</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

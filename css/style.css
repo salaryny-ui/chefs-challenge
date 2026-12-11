@@ -1,0 +1,59 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-size: 20px;
+}
+
+.carousel-item {
+    min-height: 400px;
+}
+
+.carousel-caption {
+    top: 30%;
+    bottom: auto;
+}
+
+.card {
+    border: none;
+    border-radius: 8px;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    transition: 0.2s;
+}
+
+footer {
+    margin-top: 30px;
+}
+
+.progress {
+    height: 20px;
+    border-radius: 8px;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #fdecea;
+    color: #c0392b;
+}
+
+.badge {
+    font-size: 12px;
+}
+
+.btn {
+    border-radius: 6px;
+}
+
+.form-control:focus {
+    border-color: #c0392b;
+    box-shadow: none;
+}
+
+.form-select:focus {
+    border-color: #c0392b;
+    box-shadow: none;
+}
